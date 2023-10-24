@@ -1,7 +1,5 @@
 
-# Arquitetura
-
-## Estrutura de pastas do projeto
+# Estrutura de pastas do projeto
 
 <p>Visão macro</p>
 
