@@ -1,4 +1,4 @@
-#Capa
+# Capa
 
 ## Repositório principal do trabalho de TechChanllenge turma 4 SOAT
 
@@ -20,7 +20,7 @@
 * Swagger
 * Postman
 
-# Páginas com conteúdos adicionais e detalhados
+## Páginas com conteúdos adicionais e detalhados
 
 
 
