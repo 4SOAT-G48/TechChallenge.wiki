@@ -1,8 +1,8 @@
 # Capa
 
-## Repositório principal do trabalho de TechChanllenge turma 4 SOAT
+## Objetivo
 
-<p>Este é o trabalho do grupo 48.</p>
+<p>Repositório principal do trabalho de TechChanllenge turma 4 SOAT, grupo 48.</p>
 <p>Integrantes:</p>
 
 | RM | Nome |
@@ -20,7 +20,8 @@
 * Swagger
 * Postman
 
-## Páginas com conteúdos adicionais e detalhados
+## Conteúdos adicionais
 
+<p>Páginas com detalhamentos sobre várias partes deste trabalho</p>
 
 
