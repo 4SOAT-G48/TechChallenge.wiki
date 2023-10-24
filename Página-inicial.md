@@ -1,6 +1,4 @@
-# Capa
-
-## Objetivo
+# Objetivo
 
 <p>Repositório principal do trabalho de TechChanllenge turma 4 SOAT, grupo 48.</p>
 <p>Integrantes:</p>
@@ -20,7 +18,7 @@
 * Swagger
 * Postman
 
-## Conteúdos adicionais
+# Conteúdos adicionais e detalhados
 
 <p>Páginas com detalhamentos sobre várias partes deste trabalho</p>
 
@@ -39,3 +37,12 @@ Também é possível ter o link do Miro com os dados do Event Storm.
 </details>
 
 ***
+
+[Arquitetura](https://github.com/4SOAT-G48/TechChallenge/wiki/Arquitetura)
+<details>
+
+<summary>Resumo</summary>
+
+Estrutura de pastas, diagramas diversos e detalhes ligados a arquitetura.
+
+</details>
