@@ -25,3 +25,17 @@
 <p>Páginas com detalhamentos sobre várias partes deste trabalho</p>
 
 
+***
+
+[Levantamento e análise](https://github.com/4SOAT-G48/TechChallenge/wiki/Levantamento-e-an%C3%A1lise)
+<details>
+
+<summary>Resumo</summary>
+
+Aqui serão encontradas as imagens feitas no Egon para AS IS de forma macro.
+
+Também é possível ter o link do Miro com os dados do Event Storm.
+
+</details>
+
+***
