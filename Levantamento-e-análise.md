@@ -5,7 +5,7 @@
 
 Fluxo escrito do Domain Expert. 
 
-[Domain Storytelling](Domain-Storytelling.md)
+[Domain Storytelling](https://github.com/4SOAT-G48/TechChallenge/wiki/Domain-Storytelling)
 
 # Domain Story - AS IS
 
