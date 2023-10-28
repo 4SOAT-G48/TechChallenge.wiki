@@ -1,6 +1,12 @@
 # Objetivo
 <p>Informações de levantamento e análise</p>
 
+# Domain Storytelling
+
+Fluxo escrito do Domain Expert. 
+
+[Domain Storytelling](Domain-Storytelling.md)
+
 # Domain Story - AS IS
 
 ![Pedido em andamento até ser recebido](https://github.com/4SOAT-G48/TechChallengeDocs/blob/main/imgs/Diagrams/Domain%20Story/Domain%20Story%20AS%20IS%20-%20pedido%20recebido.png)
