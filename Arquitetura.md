@@ -15,3 +15,9 @@
 <p>Este diagrama é apenas para mostrar como as classes se relacionam entre si.</p>
 
 ![Diagrama de classe genérico](https://github.com/4SOAT-G48/TechChallengeDocs/blob/main/imgs/Diagrams/Architecture/ProjectGenericClass.png)
+
+# Clean architeture
+
+<p>O projeto foi inicialmente criado visando a arquitetura Port and Adapters, neste momento foi evoluída a arquitetura do projeto para seguir também a estrutura da Clean Architecture.</p>
+
+![Diagrama de classe focado na clean architecture](https://github.com/4SOAT-G48/TechChallengeDocs/blob/main/imgs/Diagrams/Architecture/ApplicationArchitectureAfterCleanArchitecture.png)
