@@ -16,6 +16,7 @@
 * Miro: [Event Storm](https://miro.com/app/board/uXjVMlocu7s=/?share_link_id=789669365064);
 * Swagger: [Ao executar o projeto](http://localhost:8081/swagger-ui/index.html#);
   * Este documento é vivo e acompanha a evolução do código, por isso é vinculado a execução do projeto;
+  * Se ainda assim preferir a versão em arquivo pode baixa-lo [neste repositório](https://github.com/4SOAT-G48/TechChallengeDocs/blob/main/Swagger/fase2.api-docs.yaml)
 * Postman: [Neste repositório](https://github.com/4SOAT-G48/TechChallengeDocs/blob/main/Postman/Fase%202.postman_collection.json);
   * No projeto do postman tem os fluxos e passos na ordem a serem executadas conforme o fluxo do sistema;
 
