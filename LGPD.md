@@ -1,0 +1,1 @@
+Neste Link encontra-se o relatorio da LGPD: [LGPD](https://github.com/4SOAT-G48/TechChallengeDocs/tree/main/LGPD).
